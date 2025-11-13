@@ -1,0 +1,32 @@
+{
+    "bankName": "Banco Oásis",
+    "debug": false,
+    "limits": {
+        "minAmount": 25,
+        "maxAmount": 99999999
+    },
+    "locale": {
+        "currency": "USD",
+        "language": "pt"
+    },
+    "translations": {
+        "send": "Enviar",
+        "history": "Histórico",
+        "recipient": "Destinatário",
+        "amount": "Quantidade",
+        "home": "Início",
+        "recieved": "Recebido",
+        "sent": "Enviar",
+        "date": "Data",
+        "from": "De",
+        "to": "Para",
+        "error_recipientIsRequired": "É necessário informar o destinatário",
+        "error_amountIsRequired": "É necessário informar o valor",
+        "error_amountMustBeANumber": "O valor deve ser um número",
+        "error_amountMustBeGreaterThanMinAmount": "O valor deve ser maior que {{minAmount}}",
+        "error_amountMustBeLessThanMaxAmount": "O valor deve ser inferior a {{maxAmount}}",
+        "error_cantSendToYourself": "Você não pode enviar dinheiro para si mesmo",
+        "error_notEnoughFunds": "Você não tem saldo suficiente",
+        "error_receipientDoesNotExist": "O destinatário não existe"
+    }
+}

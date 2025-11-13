@@ -1,0 +1,1 @@
+import{A as o,W as e,__tla as l}from"./App-ab325964.js";let t,a,p=Promise.all([(()=>{try{return l}catch{}})()]).then(async()=>{a="/send_app",t=r=>({id:"SEND_APP",path:a,nameLocale:"Send App",color:"#f4f4f4",backgroundColor:"#222",icon:o,app:e})});export{p as __tla,t as default,a as path};
